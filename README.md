@@ -340,4 +340,3 @@ Power Drill Fixer is **closed source**. It is free to download and use for playi
 You may **not**, without written permission from the author, re-upload or redistribute it, sell it, modify it, decompile it, or remove the credits. To share it, share the link to this page. The complete terms, in English and Portuguese, are in [LICENSE.txt](LICENSE.txt).
 
 Power Drill Fixer is an unofficial tool made by a fan. It is not affiliated with, sponsored or approved by Puppet Combo or Vague Scenario LLC. Power Drill Massacre, its name, images, sounds and fonts belong to their respective owners. The banner is fan art based on the cover of the game, and the other images show the game only to explain how the tool works.
-
